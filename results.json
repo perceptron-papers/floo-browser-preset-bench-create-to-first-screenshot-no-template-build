@@ -1,0 +1,9 @@
+{
+  "create_s": 1.377,
+  "sandbox_id": "sb-5f5a3316811ed97fc285a8",
+  "first_exec_wall_s": 4.879,
+  "first_stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"title\\\": \\\"Preset Check\\\", \\\"heading\\\": \\\"agent computer ready\\\", \\\"shot_bytes\\\": 20679, \\\"inner_s\\\": 3.346}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+  "second_exec_wall_s": 2.041,
+  "second_stdout": "{\"data\":{\"exit_code\":0,\"stderr\":\"\",\"stdout\":\"{\\\"title\\\": \\\"Preset Check\\\", \\\"heading\\\": \\\"agent computer ready\\\", \\\"shot_bytes\\\": 20679, \\\"inner_s\\\": 0.809}\\n\",\"timed_out\":false,\"truncated\":false},\"success\":true}",
+  "ls_out": "{\"data\":{\"files\":[{\"name\":\"page.html\",\"size\":909,\"type\":\"file\"},{\"name\":\"shot.png\",\"size\":20679,\"type\":\"file\"}]},\"success\":true}"
+}
